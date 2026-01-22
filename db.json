@@ -1,0 +1,137 @@
+{
+  "products": [
+    {
+      "title": "Deadeye Duelist",
+      "description": "A versatile card for tempo decks. Great Value pick for casual and budget builds.",
+      "price": 3.5,
+      "category": "single",
+      "set": "MKM",
+      "rarity": "Uncommon",
+      "condition": "NM",
+      "stock": 12,
+      "image": "/images/deadeye-duelist.jpg",
+      "id": "1"
+    },
+    {
+      "title": "Amethyst Dragon",
+      "description": "Big finisher for red midrange. Hits hard and closes games fast.",
+      "price": 14.9,
+      "category": "single",
+      "set": "MH3",
+      "rarity": "Rare",
+      "condition": "NM",
+      "stock": 6,
+      "image": "/images/amethyst-dragon.jpg",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "title": "Verdant-heaven",
+      "price": 6.25,
+      "category": "single",
+      "set": "MOM",
+      "rarity": "Rare",
+      "typeLine": "Enchantment",
+      "colors": [
+        "G"
+      ],
+      "condition": "NM",
+      "stock": 7,
+      "description": "Mana value enchantment for green decks.",
+      "image": "/images/verdant-heaven.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Call to the Void",
+      "price": 2.2,
+      "category": "single",
+      "set": "OTJ",
+      "rarity": "Common",
+      "typeLine": "Sorcery",
+      "colors": [
+        "B"
+      ],
+      "condition": "NM",
+      "stock": 30,
+      "description": "excellent removal that fits many black archetypes.",
+      "image": "/images/call-to-the-void.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Sunlit Marsh",
+      "price": 9.99,
+      "category": "land",
+      "set": "BRO",
+      "rarity": "Uncommon",
+      "typeLine": "Land",
+      "colors": [
+        "W",
+        "B"
+      ],
+      "condition": "GD",
+      "stock": 10,
+      "description": "Utility land for white strategies. Great pickup for deck consistency.",
+      "image": "/images/sunlit-marsh.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Sea Gate Stormcaller",
+      "price": 4.4,
+      "category": "single",
+      "set": "MKM",
+      "rarity": "Uncommon",
+      "typeLine": "Creature — Human Wizard",
+      "colors": [
+        "U"
+      ],
+      "condition": "NM",
+      "stock": 8,
+      "description": "Spells-matter support piece. Pairs well with cantrips and burn.",
+      "image": "/images/sea-gate-stormcaller.jpg"
+    },
+    {
+      "id": "7",
+      "title": "Relic of Legends",
+      "price": 19,
+      "category": "artifact",
+      "set": "MH3",
+      "rarity": "Mythic",
+      "typeLine": "Artifact",
+      "colors": [],
+      "condition": "NM",
+      "stock": 0,
+      "description": "Premium collectible artifact. High demand, limited stock.",
+      "image": "/images/relic-of-legends.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Dawnbringer Cleric",
+      "price": 1.25,
+      "category": "single",
+      "set": "SNC",
+      "rarity": "Common",
+      "typeLine": "Creature — Soldier",
+      "colors": [
+        "W"
+      ],
+      "condition": "NM",
+      "stock": 40,
+      "description": "Solid low-curve creature for aggressive white decks.",
+      "image": "/images/dawnbringer-cleric.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "user",
+      "password": "user",
+      "role": "user"
+    },
+    {
+      "id": "2",
+      "username": "admin",
+      "password": "admin",
+      "role": "admin"
+    }
+  ]
+}
